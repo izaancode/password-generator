@@ -1,0 +1,36 @@
+body{
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+.box{
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    text-align: center;
+    border-radius: 8px;
+}
+
+input{
+    padding: 6px;
+    width: 80%;
+}
+
+button{
+    padding: 6px 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #45a049;
+}
+
+#show{
+    margin-top: 15px;
+    font-weight: bold;
+}
